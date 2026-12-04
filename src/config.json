@@ -12,6 +12,6 @@
   "region": "us-west-2",
   "replicas": 6,
   "service": "web",
-  "timeoutMs": 300,
-  "version": "1.2213.1"
+  "timeoutMs": 400,
+  "version": "1.2214.0"
 }
