@@ -5601,3 +5601,4 @@
 - 1.2242.0: release: web 1.2242.0
 - 1.2242.1: feat(checkout): show tax before payment step
 - 1.2242.2: fix(account): keep session on tab restore
+- 1.2243.0: release: web 1.2243.0
