@@ -13,5 +13,5 @@
   "replicas": 2,
   "service": "web",
   "timeoutMs": 600,
-  "version": "1.2234.2"
+  "version": "1.2235.0"
 }
