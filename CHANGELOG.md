@@ -6008,3 +6008,4 @@
 - 1.2404.2: fix(account): keep session on tab restore
 - 1.2405.0: release: web 1.2405.0
 - 1.2405.1: feat(pricing): annual toggle
+- 1.2406.0: release: web 1.2406.0
