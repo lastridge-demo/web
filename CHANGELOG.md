@@ -6087,3 +6087,4 @@
 - 1.2436.1: feat(checkout): show tax before payment step
 - 1.2436.2: fix(account): keep session on tab restore
 - 1.2437.0: release: web 1.2437.0
+- 1.2437.1: feat(pricing): annual toggle
