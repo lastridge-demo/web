@@ -5069,3 +5069,7 @@ Drift on this lane means main has commits prod has not seen; ship a release to c
 ## checkout runbook for on-call
 
 The verify step compares the ledger invariants against the deployed version (updated 2026-12-17).
+
+## checkout runbook for on-call
+
+Drift on this lane means main has commits prod has not seen; ship a release to clear it (updated 2026-12-17).
