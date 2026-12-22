@@ -7,11 +7,11 @@
     "darkMode": false,
     "rateLimitV2": true,
     "sessionRestore": false,
-    "taxPreview": false
+    "taxPreview": true
   },
   "region": "us-west-2",
   "replicas": 2,
   "service": "web",
   "timeoutMs": 900,
-  "version": "1.2676.2"
+  "version": "1.2677.0"
 }
