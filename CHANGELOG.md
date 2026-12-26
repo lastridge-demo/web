@@ -6971,3 +6971,4 @@
 - 1.2790.0: release: web 1.2790.0
 - 1.2790.1: feat(checkout): show tax before payment step
 - 1.2790.2: fix(account): keep session on tab restore
+- 1.2791.0: release: web 1.2791.0
