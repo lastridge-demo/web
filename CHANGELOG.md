@@ -6989,3 +6989,4 @@
 - 1.2797.0: release: web 1.2797.0
 - 1.2797.1: feat(pricing): annual toggle
 - 1.2798.0: release: web 1.2798.0
+- 1.2798.1: feat(checkout): show tax before payment step
